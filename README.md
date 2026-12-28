@@ -1,16 +1,21 @@
-## Hi there 👋
+### AURUM-ML — Quant Analysis
 
-<!--
-**tequiladeveloperreal/tequiladeveloperreal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Rigorous backtests and forensic audits of trading strategies.
+Honest verdicts — even when the answer is "it doesn't work".
 
-Here are some ideas to get you started:
+**Services**
+- Rigorous Backtest — from $100
+- Strategy Audit — from $150
+- Portfolio Diagnostic — from $150
+- Custom MT5 Bot — from $300
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Proof**
+- [Sample reports](https://github.com/tequiladeveloperreal/aurum-ml-samples)
+- [Services catalog](https://github.com/tequiladeveloperreal/aurum-ml-samples/blob/main/SERVICES.md)
+
+**Contact**
+- X: [@tequiladevv](https://x.com/tequiladevv)
+- Reddit: [u/Tequiladev](https://www.reddit.com/user/Tequiladev/)
+- Discord: `tequiladevv`
+
+*100% async · Payment in USDT (Binance P2P) · No magic bots, no signals, no promises.*
