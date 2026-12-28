@@ -4,10 +4,10 @@ Rigorous backtests and forensic audits of trading strategies.
 Honest verdicts — even when the answer is "it doesn't work".
 
 **Services**
-- Rigorous Backtest — from $100
-- Strategy Audit — from $150
-- Portfolio Diagnostic — from $150
-- Custom MT5 Bot — from $300
+- Rigorous Backtest — $150
+- Strategy Audit — $200
+- Portfolio Diagnostic — $200
+- Custom MT5 Bot — $300 (Python) / $330 (MQL5)
 
 **Proof**
 - [Sample reports](https://github.com/tequiladeveloperreal/aurum-ml-samples)
